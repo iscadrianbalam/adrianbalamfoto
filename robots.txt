@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://TU-DIRECCION.vercel.app/sitemap.xml
